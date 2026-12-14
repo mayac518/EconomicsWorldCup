@@ -51,6 +51,6 @@ for k in range(5):
     O.UPF=1.0; plx=O.rebuild(p,acts,core_fac); cash=feasible(plx.items,caps)
     kinds={}
     for it in plx.items[len(O.rebuild(p,core_acts,core_fac).items):]: kinds[it['kind']]=kinds.get(it['kind'],0)+1
-    print(2027+k,'cash',np.round(cash,2),'extra',round(cash.sum()-7.145,2),kinds,f'{time.time()-t0:.0f}s',flush=True)
+    print(2027+k,'cash',np.round(cash,2),'cashsum',round(cash.sum(),3),kinds,f'{time.time()-t0:.0f}s',flush=True)
 O.MINK=0
 pickle.dump((esc,core_acts,core_fac),open('escalation_plans_v2.pkl','wb'))

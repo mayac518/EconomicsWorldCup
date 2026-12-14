@@ -47,6 +47,6 @@ def draw(key,title,out):
         x=30+(n%3)*680; y=H+100+(n//3)*55
         dd.rectangle((x,y,x+40,y+40),outline=col,width=7); dd.text((x+55,y+5),txt,fill=(20,20,20),font=F(26))
     canvas.save(out)
-draw('best','Plan 3, maximum value: $17.0bn incl. fees, total risk-adjusted cost $47.2bn','../outputs/plan_max.png')
-draw(12.5,'Plan 2, defence + healthcare money now ($2.5bn/yr): total risk-adjusted cost $48.6bn','../outputs/plan_healthcare.png')
-draw('core','Plan 1, core within $1.5bn/yr: $7.15bn, total risk-adjusted cost $52.1bn','../outputs/plan_core.png')
+draw('best','Plan 3, maximum value: $18.0bn incl. fees, total risk-adjusted cost $47.8bn','../outputs/plan_max.png')
+draw(12.5,'Plan 2, defence + healthcare money now ($2.5bn/yr): total risk-adjusted cost $49.3bn','../outputs/plan_healthcare.png')
+draw('core','Plan 1, core within $1.5bn/yr: $7.15bn, total risk-adjusted cost $52.9bn','../outputs/plan_core.png')

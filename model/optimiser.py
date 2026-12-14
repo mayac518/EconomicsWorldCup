@@ -34,7 +34,7 @@ RIVER = np.array([t == 'W' for t in TYPE])
 GRID = -np.ones((32, 17), int)                                    # [col,row] -> idx
 for i, x in enumerate(R):
     GRID[x['col'], x['row']] = i
-WEAK_MT = {'G5','AD11','H3','H13','B7','AA8','AD8','J1','F6'}
+WEAK_MT = set()   # official planner data gives mountain flags directly
 COLS = [chr(65 + i) for i in range(26)] + ['AA', 'AB', 'AC', 'AD', 'AE', 'AF']
 
 
